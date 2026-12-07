@@ -1,0 +1,379 @@
+
+/* =========================================
+   CUSTOMER RELATIONSHIP MANAGEMENT SYSTEM
+   ========================================= */
+
+/* Global Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --secondary: #0f172a;
+    --success: #059669;
+    --danger: #dc2626;
+    --background: #f1f5f9;
+    --white: #ffffff;
+    --text: #334155;
+    --border: #e2e8f0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* Header Section */
+
+#Wallpaper {
+    width: 100%;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+#header {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+#header h1 {
+    color: var(--white);
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Main Container */
+
+#Container {
+    width: 92%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+#content {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px rgba(15, 23, 42, 0.08);
+    overflow-x: auto;
+}
+
+/* Register Customer Button */
+
+.add-button {
+    display: inline-block;
+    background: var(--success);
+    color: var(--white);
+    border: none;
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-bottom: 25px;
+    transition: all 0.25s ease;
+}
+
+.add-button:hover {
+    background: #047857;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(5, 150, 105, 0.25);
+}
+
+/* Customer Table */
+
+#content table {
+    width: 100%;
+    border-collapse: collapse;
+    border: none;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#content table th {
+    background: var(--secondary);
+    color: var(--white);
+    padding: 16px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: left;
+    border: none;
+    white-space: nowrap;
+}
+
+#content table td {
+    padding: 16px;
+    border: none;
+    border-bottom: 1px solid var(--border);
+    font-size: 15px;
+}
+
+#content table tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+#content table tr:hover td {
+    background-color: #eff6ff;
+    transition: background-color 0.2s ease;
+}
+
+/* Update and Delete Buttons */
+
+#content table a,
+.update-button,
+.delete-button {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+    white-space: nowrap;
+}
+
+/* Update Button */
+
+#content table td:nth-child(4) a,
+.update-button {
+    background: var(--primary);
+}
+
+#content table td:nth-child(4) a:hover,
+.update-button:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+/* Delete Button */
+
+#content table td:nth-child(5) a,
+.delete-button {
+    background: var(--danger);
+}
+
+#content table td:nth-child(5) a:hover,
+.delete-button:hover {
+    background: #b91c1c;
+    transform: translateY(-2px);
+}
+
+/* Registration and Update Page Heading */
+
+body > h2 {
+    text-align: center;
+    color: var(--secondary);
+    font-size: 28px;
+    font-weight: 600;
+    margin: 50px 15px 25px;
+}
+
+/* Registration and Update Form */
+
+body > form {
+    width: 90%;
+    max-width: 550px;
+    margin: 0 auto 40px;
+    padding: 35px;
+    background: var(--white);
+    border-radius: 15px;
+    border-top: 5px solid var(--primary);
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.1);
+}
+
+/* Form Table */
+
+form table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+form table th {
+    text-align: left;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    padding: 15px 10px 15px 0;
+}
+
+form table td {
+    padding: 12px 0;
+}
+
+/* Input Fields */
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="password"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px 14px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 15px;
+    color: var(--secondary);
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+/* Input Focus Effect */
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus,
+input[type="password"]:focus,
+input[type="tel"]:focus,
+select:focus,
+textarea:focus {
+    background: var(--white);
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+/* Submit Button */
+
+input[type="submit"] {
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 12px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: all 0.25s ease;
+}
+
+input[type="submit"]:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.25);
+}
+
+/* Full Width Form Submit Button */
+
+body > form input[type="submit"] {
+    width: 100%;
+}
+
+/* Back Button */
+
+.back-button {
+    display: inline-block;
+    text-decoration: none;
+    background: #64748b;
+    color: var(--white);
+    padding: 11px 20px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 15px;
+    transition: all 0.25s ease;
+}
+
+.back-button:hover {
+    background: #475569;
+}
+
+/* Keyboard Accessibility */
+
+a:focus-visible,
+button:focus-visible,
+input[type="submit"]:focus-visible,
+input[type="button"]:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 3px;
+}
+
+/* Form Validation Error */
+
+.error {
+    color: var(--danger);
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    #header h1 {
+        font-size: 21px;
+    }
+
+    #header {
+        padding: 22px 15px;
+    }
+
+    #Container {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    #content {
+        padding: 15px;
+    }
+
+    #content table {
+        min-width: 600px;
+    }
+
+    #content table th,
+    #content table td {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .add-button {
+        width: 100%;
+    }
+
+    body > h2 {
+        font-size: 23px;
+        margin-top: 30px;
+    }
+
+    body > form {
+        padding: 22px;
+    }
+
+    body > form table tr,
+    body > form table th,
+    body > form table td {
+        display: block;
+        width: 100%;
+    }
+
+    body > form table th {
+        padding: 10px 0 0;
+    }
+
+    body > form table td {
+        padding: 6px 0 12px;
+    }
+}
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+        animation: none !important;
+    }
+}
